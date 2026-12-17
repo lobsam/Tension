@@ -18,7 +18,7 @@
     </div>
   </div>
   <div class="image-container">
-    <img src="https://i.ibb.co/NSGFK1W/dholadhar.png" alt="Your Image" />
+    <img src="https://res.cloudinary.com/p2o9odfx/image/upload/dholadhar.webp" alt="Your Image" />
   </div>
 </template>
 

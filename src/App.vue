@@ -90,7 +90,7 @@ const retryFailedSheets = async () => {
    <RouterView> on purpose — ancestor transforms would otherwise break
    background-attachment: fixed. */
 .app-shell--home {
-  background: url('/landing.png') center / cover no-repeat fixed;
+  background: url('/landing.webp') center / cover no-repeat fixed;
 }
 
 @media (max-width: 575.98px) {
