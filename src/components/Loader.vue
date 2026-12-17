@@ -79,7 +79,7 @@ onMounted(() => {
     animationId = requestAnimationFrame(animate)
   }
 
-  img.src = '/landing.png'
+  img.src = '/landing.webp'
   window.addEventListener('resize', resize)
 
   onUnmounted(() => {

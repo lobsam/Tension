@@ -11,7 +11,7 @@
           <div class="info-graph p-3 p-sm-5 justify-content-center">
             <img
               class="img-fluid mt-5"
-              src="https://i.ibb.co/jJFR2QX/distress-min.png"
+              src="https://res.cloudinary.com/p2o9odfx/image/upload/distress.webp"
               alt="info-graph"
             />
           </div>
@@ -28,7 +28,7 @@
           <div class="py-0 py-sm-2 ps-0 ps-sm-2">
             <img
               class="img-fluid mt-5"
-              src="https://i.ibb.co/p0KsDLY/purpose-plain.png"
+              src="https://res.cloudinary.com/p2o9odfx/image/upload/purpose-plain.webp"
               alt="info-graph"
             />
           </div>
@@ -110,7 +110,7 @@ const statusMessage = computed(() => {
 </script>
 <style lang="css" scoped>
 .containers {
-  background-image: url('https://i.ibb.co/GPbHRqS/narative-background.png');
+  background-image: url('https://res.cloudinary.com/p2o9odfx/image/upload/narative-background.webp');
   background-position: center;
   background-size: cover; /* Ensures the image covers the entire container */
   background-repeat: no-repeat; /* Prevents the image from repeating */
